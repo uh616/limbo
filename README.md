@@ -13,123 +13,130 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=09090b)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=09090b)](https://www.twitch.tv/solnechniyre6enok)
 
-<h3>Монохромная тактическая консоль для <b>Diablo IV</b> на нативном Rust + Tauri v2: независимая ротация 6 скиллов по КД, Vision-детектор ХП (Barrier / Fortify / Poison / Colorblind), умная защита от чата, карты и сундука, авто-крафт под любой монитор и интерактивная карта Helltide.</h3>
+<h3>Monochrome tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — independent 6-slot CD rotation, Barrier/Fortify/Poison HP vision, automatic chat &amp; vendor guard, resolution-scaled farm/craft tools, live Helltide map, and signed auto-updates.</h3>
 
-[**Скачать LIMBO для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Сайт 6i6.lol**](https://6i6.lol) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Download LIMBO for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**6i6.lol**](https://6i6.lol) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+
+<sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 
 </div>
 
 ---
 
-## Почему LIMBO?
+## Why LIMBO?
 
-| Возможность | LIMBO (Rust + Tauri v2) | Обычные AHK-скрипты и кликеры |
+| Capability | LIMBO (Rust + Tauri v2) | Typical AHK Scripts & Clickers |
 |---|:---:|:---:|
-| **Нативный движок Rust (установщик ~2 МБ, <1% CPU)** | Да | Нет (скриптовый интерпретатор) |
-| **Независимый планировщик 6 скиллов (`DPS · КД · Тайм · ХП% · Выкл`)** | Да | Линейные задержки |
-| **Vision-детектор ХП сквозь Barrier, Fortify, Poison и фильтры дальтонизма** | Да | Ложные срабатывания на барьерах |
-| **Авто-пауза при открытой Карте мира, Кузнеце, Сундуке и вводе в Чат (`Enter`)** | Да | Сбивают клики и перехватывают текст |
-| **Порог удержания `ПКМ` (150 мс) — короткий клик никогда не дублируется** | Да | Ломают `Show Materials`, инвентарь и пины |
-| **Универсальный авто-масштаб крафта под `1080p / 1440p / 4K / 21:9`** | Да | Жёсткие пиксели под 1 экран |
-| **Живые таймеры World Boss / Helltide / Legion + карта поверх игры (`Alt+M`)** | Да | Нет |
-| **Неактивирующий прозрачный HUD-оверлей (клики проходят сквозь)** | Да | Мигает и ворует фокус |
-| **Автообновления с криптоподписью `Ed25519` в 1 клик** | Да | Ручная переустановка |
-| **Нулевое вмешательство в память игры (только чтение экрана + Win32 ввод)** | Да | Зависит от реализации |
+| **Native Rust engine (~2 MB installer, <1% CPU)** | Yes | No (interpreted script overhead) |
+| **Independent 6-slot scheduler (`DPS · CD · Timer · HP% · Off`)** | Yes | Linear blocking delays |
+| **HP Vision through Barrier, Fortify, Poison & Colorblind filters** | Yes | Breaks under shields or shaders |
+| **Auto-pause on World Map, Stash, Blacksmith, Occultist, Codex & Chat** | Yes | Hijacks typing and breaks clicks |
+| **150 ms RMB hold grace — short clicks never double-fire** | Yes | Breaks Show Materials, equip & map pins |
+| **Auto-scaled farm & craft across `1080p / 1440p / 4K / 21:9`** | Yes | Hardcoded single-resolution pixels |
+| **Live World Boss / Helltide / Legion timers + overlay map (`Alt+M`)** | Yes | None |
+| **Non-activating click-through HUD overlay** | Yes | Flickers or steals game focus |
+| **1-click Ed25519 cryptographically signed auto-updates** | Yes | Manual re-download every release |
+| **Zero memory reading or DLL injection (screen pixels + Win32 input only)** | Yes | Varies |
 
 ---
 
-## Основные модули
+## Core Modules
 
-### 1. Конструктор 3×2 и независимая ротация 6 скиллов
-Каждый слот панели Diablo IV работает в своём независимом канале (`DPS`, `КД`, `Таймер`, `ХП%`, `Выкл`) с настраиваемым интервалом, рандомизацией задержек (**Humanize ±мс**), опциональной вторичной клавишей `Send` (для чистых нажатий без перехвата мыши) и отдельными **макросами на удержание** (например, `Perma-TP R + Q` или `Hold Hydra RMB` с порогом 150 мс, чтобы обычный клик правой кнопкой оставался одиночным).
+### 1. 3×2 Tactical Skill Deck & Independent 6-Channel Rotation
+Each Diablo IV skill slot runs on its own independent scheduling channel (`DPS`, `CD`, `Timer`, `HP%`, `Off`) with configurable cadence, randomized **Humanize (±ms)** jitter, optional secondary `Send` keyboard bindings (preventing mouse interference during looting), and dedicated **Hold & Weave macros** (e.g. `Perma-TP R + Q` or `Hold Hydra RMB` with a 150 ms hold grace so normal single right-clicks stay crisp and native).
 
 <div align="center">
-  <img src="assets/shot-builder.png" alt="LIMBO — Конструктор 6 скиллов и макросы на удержание" width="96%" />
+  <img src="assets/shot-builder.png" alt="LIMBO — 6-Slot Skill Deck & Hold Macros" width="96%" />
 </div>
 
 ---
 
-### 2. Vision-движок: ХП сквозь Barrier / Fortify / Poison + защита от меню и чата
-Движок захватывает минимальную полосу HUD за ~0.03 мс без аллокаций и точно различает реальный бой, город, открытые окна и перекрытия:
-- **Шар ХП и авто-зелье:** видит реальный уровень здоровья даже сквозь синий **Ice Armor Barrier**, тёмный шов **Fortify** и ядовитый DoT (**Анти-яд**). Поддерживает пресеты цветопередачи (`Standard`, `Protanopia`, `Deuteranopia`, `Tritanopia`) и обучение своего цвета в 1 клик.
-- **Структурная защита от ложных нажатий:** мгновенно распознаёт **Карту мира / Кодекс / Соц-меню**, окна **Кузнеца / Оккультиста / Сундука / Торговца / Куба** (свободный ввод в поиск и одиночный `ПКМ` без `Enter` и `F6`), **игровой чат** (`Enter`), а также включает **авто-поток печати** (2 обычные буквы подряд защищают любое поле поиска в Древе умений / Парагоне).
+### 2. Vision Engine: Barrier / Fortify / Poison HP + 4-Layer Input Guard
+Zero-allocation Win32 GDI strip capture (~0.03 ms) accurately separates live combat, town idle, menus, and UI overlays without touching game memory:
+- **Health Orb & Auto-Potion:** reads real HP underneath translucent blue **Ice Armor Barrier**, dark **Fortify** shadow seams, and lethal **Poison DoT** (**Anti-Poison**). Includes built-in colorblind presets (`Standard`, `Protanopia`, `Deuteranopia`, `Tritanopia`) plus 1-click custom HSV color sampling.
+- **4-Layer Automatic Input Guard (no manual `F6` toggle required):**
+  1. **Dual-Panel Detection:** automatically recognizes **Blacksmith, Stash, Occultist, Jeweler, Purveyor & Horadric Cube** from keystroke #1 — typing in search/filter fields and right-clicking (`Show Materials`, equip) pass through natively while craft F-keys remain active.
+  2. **Fullscreen Menu Guard:** pauses rotation, hides the top-left HUD, and unblocks typing on **World Map, Codex of Power, Collections, Social & Shop**.
+  3. **Automatic Typing Flow:** typing 2 consecutive non-macro letters or `Backspace` opens a rolling 2.4 s safe typing window for **Skill Tree, Paragon Board**, and any other search box without pressing `Enter`.
+  4. **Chat Guard (`Enter`):** pressing `Enter` switches to `CHAT` mode immediately and exits cleanly on `Enter`, `Esc`, clicking the game world, or pressing your rotation trigger.
 
 <div align="center">
-  <img src="assets/shot-calibration.png" alt="LIMBO — Живой монитор зрения и HSV-калибровка" width="96%" />
+  <img src="assets/shot-calibration.png" alt="LIMBO — Live Vision Monitor & HSV Calibration" width="96%" />
 </div>
 
 ---
 
-### 3. Фарм-утилиты и авто-крафт под любое разрешение
-Все координаты автоматически масштабируются по якорям интерфейса Diablo IV под **1080p, 1440p, 4K и Ultrawide 21:9** (при необходимости любую точку можно подправить встроенной пипеткой):
-- **Фарм:** пылесос лута (`Vacuum Loot`), быстрый сброс (`Fast Drop`), перенос всего инвентаря в сундук (`Fast Stash`), быстрый сброс подземелья (`Reset Dungeons`), спам `ЛКМ` / `ПКМ`.
-- **Авто-крафт:** 4 режима **Куба Хорадримов** (снятие синьки, белые → уники, полный цикл, Transfigure), **Кузнец**, **Оболы** с визуальным фильтром Древних вещей (**GA / Ancestral**) и **Ювелир**. Повторное нажатие хоткея или `Esc` мгновенно останавливает цикл.
+### 3. Resolution-Independent Farm Utilities & Auto-Craft
+All UI coordinates normalize automatically via Diablo IV anchor ratios across **1080p, 1440p, 4K, and 21:9 Ultrawide** (with a built-in eyedropper for fine per-point overrides):
+- **Farm Utilities:** Vacuum Loot (hold LMB spam), Fast Drop (`Ctrl + LMB`), Fast Stash (full 33-slot inventory transfer), 1-key Reset Dungeons, and Hold LMB/RMB spam.
+- **Auto-Craft:** 4 **Horadric Cube** modes (strip magic, common → unique, full craft cycle, Transfigure), **Blacksmith** forging, **Purveyor (Obols)** with visual **Greater Affix / Ancestral** filtering, and **Jeweler** gem crafting. Press the hotkey again or hit `Esc` to abort immediately.
 
 <div align="center">
-  <img src="assets/shot-craft.png" alt="LIMBO — Фарм-утилиты и авто-крафт" width="96%" />
+  <img src="assets/shot-craft.png" alt="LIMBO — Farm Utilities & Auto-Craft Suite" width="96%" />
 </div>
 
 ---
 
-### 4. Живые таймеры событий и интерактивная карта Helltide
-Синхронизация в реальном времени с базой мировых событий Diablo IV — точные таймеры **World Boss** (с именем босса, зоной и флагом Whisper), **Helltide** (автовыбор активной зоны) и **Legion**, настраиваемые синтезированные звуковые алерты (44.1 kHz) и встроенная интерактивная карта всех 7 зон Санктуария, открывающаяся поверх игры по `Alt + M`.
+### 4. Live World Events & Interactive Helltide Map
+Real-time synchronization with Sanctuary event feeds — accurate countdowns for **World Boss** (boss name, location & Whisper badge), **Helltide** (auto-selecting the live zone), and **Legion**, paired with LIMBO's dark 44.1 kHz analog audio alerts and an interactive 7-zone map toggleable over the game with `Alt + M`.
 
 <div align="center">
-  <img src="assets/shot-events.png" alt="LIMBO — Мировые события и интерактивная карта Helltide" width="96%" />
+  <img src="assets/shot-events.png" alt="LIMBO — World Events & Interactive Helltide Map" width="96%" />
 </div>
 
 ---
 
-### 5. HUD-оверлей, обмен билдами и криптографическое автообновление (`Ed25519`)
-- **Прозрачный монохромный HUD-оверлей** не перехватывает фокус и пропускает клики сквозь себя: показывает статус (`ACTIVE` / `STANDBY` / `CHAT` / `PANEL` / `PAUSE`), 6 индикаторов готовности скиллов, таймеры `WB / HT`, активный профиль и `% HP`.
-- **Обмен билдами в 1 строку:** копируйте и импортируйте полные конфиги билдов кодами `LMB1:...` (обратно совместимо с `HG1:...`).
-- **Автообновления в 1 клик:** проверяются автоматически при запуске, проходят проверку криптоподписи **Ed25519** и обновляют приложение без потери профилей и калибровки.
+### 5. Monochrome HUD Overlay, Build Share Codes & Signed Auto-Updates (`Ed25519`)
+- **Click-through HUD Overlay:** matte monochrome status strip (`ACTIVE` / `STANDBY` / `CHAT` / `PANEL` / `PAUSE`), 6 live skill-ready indicators, `WB / HT` timers, active profile, and `% HP` — zero focus stealing and auto-hides on the World Map.
+- **1-Line Build Sharing:** copy and import complete rotation profiles via `LMB1:...` share codes (backwards compatible with legacy `HG1:...`).
+- **1-Click Signed Updates:** verifies every release against an embedded **Ed25519** public key and updates seamlessly without touching your profiles or calibration.
 
 <div align="center">
-  <img src="assets/shot-system.png" alt="LIMBO — Система и криптографическое автообновление" width="96%" />
+  <img src="assets/shot-system.png" alt="LIMBO — System Settings & Ed25519 Auto-Updater" width="96%" />
 </div>
 
 ---
 
-## Горячие клавиши (по умолчанию)
+## Default Hotkeys
 
-| Клавиша | Действие |
+| Key | Action |
 |---|---|
-| `F11` | Открыть / скрыть окно **LIMBO** поверх Diablo IV (без Alt+Tab) |
-| `F6` | Ручная пауза движка (полное отключение макросов) |
-| `Alt + M` | Открыть / скрыть интерактивную карту Helltide поверх игры |
-| `Mouse5` | Включить / выключить боевую ротацию (Toggle или Hold) |
-| `Enter` | Автоматический режим ввода в чат (`Esc` / `Enter` / клик — выход) |
-| `V` / `F4` | Пылесос лута (при удержании) |
-| `F3` | Быстрый сброс из инвентаря (`Ctrl + ЛКМ`) |
-| `F5` | Перенос всего инвентаря в сундук (повторное нажатие — стоп) |
-| `4` | Быстрый Reset Dungeons |
-| `Esc` | Мгновенная остановка любого авто-крафта или закрытие карты |
+| `F11` | Toggle **LIMBO** always-on-top over Diablo IV (no Alt+Tab) |
+| `F6` | Manual engine pause / resume |
+| `Alt + M` | Toggle interactive Helltide Map overlay |
+| `Mouse5` | Start / stop combat rotation (Toggle or Hold) |
+| `Enter` | Auto-enter Chat Typing mode (`Enter` / `Esc` / world click exits) |
+| `V` / `F4` | Vacuum Loot (hold) |
+| `F3` | Fast Drop (`Ctrl + LMB`, hold) |
+| `F5` | Fast Stash full inventory (press again to stop) |
+| `4` | 1-key Reset Dungeons |
+| `Esc` | Abort any active craft cycle or close map overlay |
 
-*(Все клавиши переназначаются прямо в интерфейсе нажатием на соответствующий кейкап.)*
+*(Every keybind can be remapped directly in the UI by clicking its keycap.)*
 
 ---
 
-## Установка и автообновление (Windows x64)
+## Installation & Auto-Updates (Windows x64)
 
-1. Перейдите в раздел [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте установщик **`LIMBO_x.y.z_x64-setup.exe`**.
-2. Запустите установщик — установка проходит в пользовательскую папку `%LOCALAPPDATA%` (**права администратора не требуются**).
-3. При выходе новой версии в верхней панели **LIMBO** появится белая кнопка **`vX.Y.Z`** — один клик скачивает, проверяет подпись `Ed25519` и обновляет приложение с сохранением всех ваших профилей.
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download **`LIMBO_x.y.z_x64-setup.exe`**.
+2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
+3. Whenever a new release ships, a stark white **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, verifies the `Ed25519` signature, installs, and relaunches with all settings preserved.
 
-> **Про окно Windows SmartScreen при первом запуске:**
-> Релиз не подписан платным EV-сертификатом Microsoft, поэтому при первой установке Windows может показать стандартное предупреждение SmartScreen — нажмите **«Подробнее» → «Выполнить в любом случае»**. Последующие автообновления проходят автоматически внутри программы.
+> **Windows SmartScreen Note:**
+> Independent releases are not signed with a commercial EV Authenticode certificate, so Windows may display a SmartScreen prompt on the very first run — click **More info → Run anyway**. Subsequent in-app auto-updates are verified via Ed25519 and run smoothly inside LIMBO.
 
 <details>
-<summary><b>Безопасность, архитектура и хранение настроек</b></summary>
+<summary><b>Safety, Architecture & Local Configuration</b></summary>
 
-- **Принцип работы:** LIMBO использует исключительно чтение пикселей экрана (Win32 GDI) и стандартный синтетический ввод (`SendInput`). Приложение не читает и не модифицирует память процесса `Diablo IV.exe`, не внедряет DLL и не перехватывает сетевой трафик. Использование любой автоматизации в онлайн-играх остаётся на усмотрение пользователя.
-- **Конфигурация:** все профили, хоткеи и калибровки хранятся локально в `%APPDATA%\LIMBO\config.json` (при переходе с ранних версий `HELLGRID` настройки мигрируют автоматически).
-- **Приватность:** ноль телеметрии, ноль аналитики, сетевые запросы идут только к публичному расписанию событий (`helltides.com`) и проверке обновлений на `github.com/uh616/limbo`.
+- **How it works:** LIMBO relies solely on standard Win32 screen pixel reading (GDI) and hardware-style synthetic input (`SendInput`). It never reads or writes `Diablo IV.exe` memory, never injects DLLs, and never intercepts game network traffic. Use any automation in online games at your own discretion.
+- **Local storage:** all profiles, keybinds, and calibration points live locally in `%APPDATA%\LIMBO\config.json` (existing `HELLGRID` configs migrate automatically on first launch).
+- **Privacy:** zero telemetry, zero analytics; the only network requests are public event timers (`helltides.com`) and signed update checks on `github.com/uh616/limbo`.
+- **Language:** full **English & Russian** UI built in (`RU / EN` switch in the titlebar).
 
 </details>
 
 ---
 
 <div align="center">
-  <sub>Сделано с болью и любовью · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://t.me/solnechniyre6enok">@solnechniyre6enok</a></sub>
+  <sub>Made with pain and love by 616 · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://t.me/solnechniyre6enok">@solnechniyre6enok</a></sub>
 </div>
