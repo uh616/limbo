@@ -157,7 +157,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download **`LIMBO_2.1.3_x64-setup.exe`**.
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download **`LIMBO_2.1.4_x64-setup.exe`**.
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a frosted **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, verifies the `Ed25519` signature, installs, and relaunches with all settings preserved.
 
