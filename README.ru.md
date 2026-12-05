@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.png?v=210" alt="LIMBO v2.1 — Тактическая консоль для Diablo IV" width="100%" />
+<img src="assets/hero-banner.png?v=211" alt="LIMBO v2.1 — Тактическая консоль для Diablo IV" width="100%" />
 
 <br />
 <br />
@@ -50,45 +50,45 @@
 
 ### 1. Конструктор скиллов (8 режимов + условия)
 <div align="center">
-  <img src="assets/shot-builder.png?v=210" alt="LIMBO v2.1 — 8-Mode Skill Deck" width="96%" />
+  <img src="assets/shot-builder.png?v=211" alt="LIMBO v2.1 — 8-Mode Skill Deck" width="96%" />
 </div>
 
 ### 2. PRO Студия комбо и живой рекордер
 <div align="center">
-  <img src="assets/shot-studio.png?v=210" alt="LIMBO v2.1 — PRO Sequence Studio" width="96%" />
+  <img src="assets/shot-studio.png?v=211" alt="LIMBO v2.1 — PRO Sequence Studio" width="96%" />
 </div>
 
 ### 3. Профили, чистый старт и быстрый свап (`Alt+1..4`)
 <div align="center">
-  <img src="assets/shot-profiles.png?v=210" alt="LIMBO v2.1 — Profiles" width="96%" />
+  <img src="assets/shot-profiles.png?v=211" alt="LIMBO v2.1 — Profiles" width="96%" />
 </div>
 
 ### 4. Двойной Vision-монитор (ХП + Ресурс) и калибровка
 <div align="center">
-  <img src="assets/shot-calibration.png?v=210" alt="LIMBO v2.1 — Dual-Orb Vision & Calibration" width="96%" />
+  <img src="assets/shot-calibration.png?v=211" alt="LIMBO v2.1 — Dual-Orb Vision & Calibration" width="96%" />
 </div>
 
 ### 5. Авто-крафт, умный авто-мусор и WinRT OCR Авто-Ролл
 <div align="center">
-  <img src="assets/shot-craft.png?v=210" alt="LIMBO v2.1 — Craft & WinRT OCR" width="96%" />
+  <img src="assets/shot-craft.png?v=211" alt="LIMBO v2.1 — Craft & WinRT OCR" width="96%" />
 </div>
 
 ### 6. Живые события, карта Helltide (`Alt+M`) и система
 <div align="center">
-  <img src="assets/shot-events.png?v=210" alt="LIMBO v2.1 — Events & Helltide Map" width="96%" />
+  <img src="assets/shot-events.png?v=211" alt="LIMBO v2.1 — Events & Helltide Map" width="96%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/shot-system.png?v=210" alt="LIMBO v2.1 — System & Auto-Updater" width="96%" />
+  <img src="assets/shot-system.png?v=211" alt="LIMBO v2.1 — System & Auto-Updater" width="96%" />
 </div>
 
 ---
 
 ## Установка (Windows x64)
 
-1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.0_x64-setup.exe`**.
+1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.1_x64-setup.exe`**.
 2. Запустите установщик (устанавливается в `%LOCALAPPDATA%`, права администратора не нужны; язык `RU / EN` переключается в шапке окна).
 3. Новые версии прилетают автоматически по кнопке **`vX.Y.Z`** в шапке с проверкой криптоподписи `Ed25519`.
 
