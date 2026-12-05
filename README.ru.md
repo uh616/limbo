@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.png" alt="LIMBO v2.0 — Liquid Glass консоль для Diablo IV" width="100%" />
+<img src="assets/hero-banner.png" alt="LIMBO v2.1 — Тактическая консоль для Diablo IV" width="100%" />
 
 <br />
 <br />
@@ -13,9 +13,9 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
-<h3>Тактическая консоль для <b>Diablo IV</b> в дизайне тёмного жидкого стекла (<b>Liquid Glass</b>) на нативном Rust + Tauri v2: 8 режимов скиллов с условиями между слотами, PRO Студия комбо с живым рекордером, чтение обоих шаров (ХП + Ресурс), WinRT OCR авто-ролл аффиксов, умный авто-мусор (GA / Мифики), карта Helltide и автообновления Ed25519.</h3>
+<h3>Тактическая консоль для <b>Diablo IV</b> в строгом монохромном стекле с прямыми углами (Rust + Tauri v2): 8 режимов скиллов с условиями между слотами, PRO Студия комбо с живым рекордером, чтение ХП и Ресурса, полный Occultist WinRT OCR авто-ролл аффиксов, умный авто-мусор (GA / Мифики), карта Helltide и автообновления Ed25519.</h3>
 
-[**Скачать LIMBO v2.0 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Скачать LIMBO v2.1 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><a href="README.md">English</a> · <b>Русский</b></sub>
 
@@ -23,9 +23,18 @@
 
 ---
 
-## Что нового в LIMBO v2.0?
+## FREE и LIMBO PRO
 
-- **Дизайн Smoked Obsidian Liquid Glass:** полупрозрачные стеклянные карточки с бликами по верхнему краю, капсульные переключатели и стеклянный HUD-оверлей.
+| Тариф | Что включено |
+|---|---|
+| **LIMBO FREE** | Конструктор (6 слотов · 8 режимов), Hold-макросы, Профили + свап `Alt+1..4`, Двойной Vision + HUD-оверлей, Карта и События (`Alt+M`), а также **Пылесос лута**, **Быстрый ресет подземелий** и **Спам ПКМ**. |
+| **LIMBO PRO** *(Ed25519 HWID ключ)* | **PRO Студия комбо и живой рекордер**, **Occultist WinRT OCR Авто-ролл** (полный цикл `Enchant -> Accept -> 2 строки -> Replace Affix -> Close`), **Умный авто-мусор** (`Alt+J`), **Быстрый сброс** (`F3`), **Всё в сундук** (`F5`), **Спам ЛКМ** (`F2`), **Куб Хорадримов**, **Кузнец**, **Оболы** и **Ювелир**. |
+
+---
+
+## Что нового в LIMBO v2.1?
+
+- **Строгий монохром с прямыми краями (как 6i6.lol / YouMinutes):** убраны скругления, починена тень и слоты в HUD-оверлее поверх игры.
 - **8 режимов в Конструкторе + Условия между слотами:** добавлены **Канал (`HoldChannel`)** с микро-отпусканием 22 мс для Whirlwind / Incinerate / Lightning Storm, **`Res<` / `Res>`** по проценту ресурса и зависимости вида *«только если Слот N готов / на КД»*.
 - **PRO Студия комбо и живой рекордер:** собирайте любые цепочки (`Нажатие`, `Удержание`, `Пауза`, `Ждать КД слота`, `Ждать Ресурс %`, `ЛКМ`, `ПКМ`) или жмите **Запись** — LIMBO запишет ваши тайминги сам.
 - **Двойной Vision-движок (Шар ХП + Шар Ресурса):** универсальное чтение Маны / Ярости / Духа / Эссенции / Энергии / Бодрости всех 6 классов за один 0.04 мс захват экрана.
@@ -41,45 +50,45 @@
 
 ### 1. Конструктор скиллов (8 режимов + условия)
 <div align="center">
-  <img src="assets/shot-builder.png" alt="LIMBO v2.0 — 8-Mode Skill Deck" width="96%" />
+  <img src="assets/shot-builder.png" alt="LIMBO v2.1 — 8-Mode Skill Deck" width="96%" />
 </div>
 
 ### 2. PRO Студия комбо и живой рекордер
 <div align="center">
-  <img src="assets/shot-studio.png" alt="LIMBO v2.0 — PRO Sequence Studio" width="96%" />
+  <img src="assets/shot-studio.png" alt="LIMBO v2.1 — PRO Sequence Studio" width="96%" />
 </div>
 
 ### 3. Профили, чистый старт и быстрый свап (`Alt+1..4`)
 <div align="center">
-  <img src="assets/shot-profiles.png" alt="LIMBO v2.0 — Profiles" width="96%" />
+  <img src="assets/shot-profiles.png" alt="LIMBO v2.1 — Profiles" width="96%" />
 </div>
 
 ### 4. Двойной Vision-монитор (ХП + Ресурс) и калибровка
 <div align="center">
-  <img src="assets/shot-calibration.png" alt="LIMBO v2.0 — Dual-Orb Vision & Calibration" width="96%" />
+  <img src="assets/shot-calibration.png" alt="LIMBO v2.1 — Dual-Orb Vision & Calibration" width="96%" />
 </div>
 
 ### 5. Авто-крафт, умный авто-мусор и WinRT OCR Авто-Ролл
 <div align="center">
-  <img src="assets/shot-craft.png" alt="LIMBO v2.0 — Craft & WinRT OCR" width="96%" />
+  <img src="assets/shot-craft.png" alt="LIMBO v2.1 — Craft & WinRT OCR" width="96%" />
 </div>
 
 ### 6. Живые события, карта Helltide (`Alt+M`) и система
 <div align="center">
-  <img src="assets/shot-events.png" alt="LIMBO v2.0 — Events & Helltide Map" width="96%" />
+  <img src="assets/shot-events.png" alt="LIMBO v2.1 — Events & Helltide Map" width="96%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/shot-system.png" alt="LIMBO v2.0 — System & Auto-Updater" width="96%" />
+  <img src="assets/shot-system.png" alt="LIMBO v2.1 — System & Auto-Updater" width="96%" />
 </div>
 
 ---
 
 ## Установка (Windows x64)
 
-1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.0.0_x64-setup.exe`**.
+1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.0_x64-setup.exe`**.
 2. Запустите установщик (устанавливается в `%LOCALAPPDATA%`, права администратора не нужны; язык `RU / EN` переключается в шапке окна).
 3. Новые версии прилетают автоматически по кнопке **`vX.Y.Z`** в шапке с проверкой криптоподписи `Ed25519`.
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.png" alt="LIMBO v2.0 — Liquid Glass Tactical Console for Diablo IV" width="100%" />
+<img src="assets/hero-banner.png" alt="LIMBO v2.1 — Monochrome Sharp Glass Tactical Console for Diablo IV" width="100%" />
 
 <br />
 <br />
@@ -13,9 +13,9 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
-<h3>Smoked Obsidian <b>Liquid Glass</b> tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, Windows WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and Ed25519 auto-updates.</h3>
+<h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, full Occultist WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and Ed25519 auto-updates.</h3>
 
-[**Download LIMBO v2.0 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 
@@ -23,9 +23,18 @@
 
 ---
 
-## Why LIMBO v2.0?
+## FREE vs LIMBO PRO
 
-| Capability | LIMBO v2.0 (Rust + Tauri v2) | Typical AHK Scripts & Clickers |
+| Tier | Included Modules |
+|---|---|
+| **LIMBO FREE** | 6-Slot 8-Mode Skill Deck, Hold & Weave Macros, Profiles + `Alt+1..4` Quick-Swap, Dual-Orb Vision + HUD Overlay, Live Events + Helltide Map (`Alt+M`), plus **Vacuum Loot**, **Reset Dungeons**, and **RMB Spam**. |
+| **LIMBO PRO** *(Ed25519 HWID key)* | **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller** (full `Enchant -> Accept -> 2-Row OCR -> Replace -> Close` loop), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, and **Jeweler Gems**. |
+
+---
+
+## Why LIMBO v2.1?
+
+| Capability | LIMBO v2.1 (Rust + Tauri v2) | Typical AHK Scripts & Clickers |
 |---|:---:|:---:|
 | **Native Rust engine (~2 MB installer, <1% CPU)** | Yes | No (interpreted script overhead) |
 | **8-mode Skill Deck (`DPS · CD · Tmr · HP% · Chn · Res< · Res> · Off`)** | Yes | Linear blocking delays |
@@ -50,7 +59,7 @@ Every Diablo IV skill slot runs on an independent 10 ms scheduling channel:
 - **Hold & Weave Macros:** dedicated hold-weave loops (e.g. `Perma-TP R + Q` or `Hold Hydra RMB` with a 150 ms hold grace so short clicks like `Show Materials` stay native).
 
 <div align="center">
-  <img src="assets/shot-builder.png" alt="LIMBO v2.0 — Liquid Glass 8-Mode Skill Deck" width="96%" />
+  <img src="assets/shot-builder.png" alt="LIMBO v2.1 — Sharp Dark Glass 8-Mode Skill Deck" width="96%" />
 </div>
 
 ---
@@ -62,7 +71,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 - **Live Recorder:** click **Record**, press your combo sequence in LIMBO or live in Diablo IV, and press `Esc` — exact inter-key delays are captured automatically.
 
 <div align="center">
-  <img src="assets/shot-studio.png" alt="LIMBO v2.0 — PRO Sequence Studio & Live Recorder" width="96%" />
+  <img src="assets/shot-studio.png" alt="LIMBO v2.1 — PRO Sequence Studio & Live Recorder" width="96%" />
 </div>
 
 ---
@@ -73,7 +82,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 - **1-Line Build Codes (`LMB2:`):** export and share full 8-mode + PRO Sequence profiles (backwards compatible with legacy `LMB1:` and `HG1:` codes).
 
 <div align="center">
-  <img src="assets/shot-profiles.png" alt="LIMBO v2.0 — Build Profiles & Alt+1..4 Quick-Swap" width="96%" />
+  <img src="assets/shot-profiles.png" alt="LIMBO v2.1 — Build Profiles & Alt+1..4 Quick-Swap" width="96%" />
 </div>
 
 ---
@@ -89,7 +98,7 @@ A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Or
   4. **Chat Guard (`Enter`):** immediately enters `CHAT` mode and exits cleanly on `Enter`, `Esc`, clicking the game world, or pressing your rotation trigger.
 
 <div align="center">
-  <img src="assets/shot-calibration.png" alt="LIMBO v2.0 — Live Dual-Orb Vision Monitor & HSV Calibration" width="96%" />
+  <img src="assets/shot-calibration.png" alt="LIMBO v2.1 — Live Dual-Orb Vision Monitor & HSV Calibration" width="96%" />
 </div>
 
 ---
@@ -101,24 +110,24 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 - **Farm & Craft Suite:** Vacuum Loot, Fast Drop (`Ctrl+LMB`), Fast Stash, 1-key Reset Dungeons, 4 **Horadric Cube** modes, **Blacksmith** forging, **Purveyor (Obols)** with Ancestral filter, and **Jeweler** gem crafting. Press `Esc` anytime to abort.
 
 <div align="center">
-  <img src="assets/shot-craft.png" alt="LIMBO v2.0 — Auto-Craft, Smart Auto-Junk & WinRT OCR Auto-Roller" width="96%" />
+  <img src="assets/shot-craft.png" alt="LIMBO v2.1 — Auto-Craft, Smart Auto-Junk & WinRT OCR Auto-Roller" width="96%" />
 </div>
 
 ---
 
 ### 6. Live World Events, Interactive Helltide Map, Run Timer & Signed Updates
 - **World Events & Overlay Map (`Alt + M`):** live countdowns for **World Boss**, **Helltide** (auto-selecting the active zone), and **Legion** with LIMBO's 44.1 kHz dark analog audio alerts.
-- **Pit & Boss Run Session Timer:** tracks live run duration, completed runs, average pace, and runs/hr right in the translucent **Liquid Glass HUD Pill** (auto-splits on `Reset Dungeons` or manual `Alt + R`).
+- **Pit & Boss Run Session Timer:** tracks live run duration, completed runs, average pace, and runs/hr right in the translucent **Sharp Dark Glass HUD Bar** (auto-splits on `Reset Dungeons` or manual `Alt + R`).
 - **1-Click Signed Updates (`Ed25519`):** cryptographically verified updates install seamlessly without touching your profiles or calibration.
 
 <div align="center">
-  <img src="assets/shot-events.png" alt="LIMBO v2.0 — World Events & Interactive Helltide Map" width="96%" />
+  <img src="assets/shot-events.png" alt="LIMBO v2.1 — World Events & Interactive Helltide Map" width="96%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/shot-system.png" alt="LIMBO v2.0 — System Settings, Run Timer & Ed25519 Updater" width="96%" />
+  <img src="assets/shot-system.png" alt="LIMBO v2.1 — System Settings, Run Timer & Ed25519 Updater" width="96%" />
 </div>
 
 ---
@@ -148,7 +157,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download **`LIMBO_2.0.0_x64-setup.exe`**.
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download **`LIMBO_2.1.0_x64-setup.exe`**.
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a frosted **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, verifies the `Ed25519` signature, installs, and relaunches with all settings preserved.
 
