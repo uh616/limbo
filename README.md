@@ -9,13 +9,13 @@
 [![Downloads](https://img.shields.io/github/downloads/uh616/limbo/total?style=for-the-badge&color=27272a&labelColor=060709&label=DOWNLOADS)](https://github.com/uh616/limbo/releases)
 [![Platform](https://img.shields.io/badge/Windows-x64-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Stack](https://img.shields.io/badge/Rust-Tauri_v2-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
-[![Website](https://img.shields.io/badge/6i6.lol-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://6i6.lol)
+[![Website](https://img.shields.io/badge/6i6.lol-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://6i6.lol/limbo)
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
 <h3>Smoked Obsidian <b>Liquid Glass</b> tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, Windows WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and Ed25519 auto-updates.</h3>
 
-[**Download LIMBO v2.0 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**6i6.lol**](https://6i6.lol) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Download LIMBO v2.0 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 
