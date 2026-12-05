@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.png" alt="LIMBO v2.1 — Monochrome Sharp Glass Tactical Console for Diablo IV" width="100%" />
+<img src="assets/hero-banner.png?v=210" alt="LIMBO v2.1 — Monochrome Sharp Glass Tactical Console for Diablo IV" width="100%" />
 
 <br />
 <br />
@@ -59,7 +59,7 @@ Every Diablo IV skill slot runs on an independent 10 ms scheduling channel:
 - **Hold & Weave Macros:** dedicated hold-weave loops (e.g. `Perma-TP R + Q` or `Hold Hydra RMB` with a 150 ms hold grace so short clicks like `Show Materials` stay native).
 
 <div align="center">
-  <img src="assets/shot-builder.png" alt="LIMBO v2.1 — Sharp Dark Glass 8-Mode Skill Deck" width="96%" />
+  <img src="assets/shot-builder.png?v=210" alt="LIMBO v2.1 — Sharp Dark Glass 8-Mode Skill Deck" width="96%" />
 </div>
 
 ---
@@ -71,7 +71,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 - **Live Recorder:** click **Record**, press your combo sequence in LIMBO or live in Diablo IV, and press `Esc` — exact inter-key delays are captured automatically.
 
 <div align="center">
-  <img src="assets/shot-studio.png" alt="LIMBO v2.1 — PRO Sequence Studio & Live Recorder" width="96%" />
+  <img src="assets/shot-studio.png?v=210" alt="LIMBO v2.1 — PRO Sequence Studio & Live Recorder" width="96%" />
 </div>
 
 ---
@@ -82,7 +82,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 - **1-Line Build Codes (`LMB2:`):** export and share full 8-mode + PRO Sequence profiles (backwards compatible with legacy `LMB1:` and `HG1:` codes).
 
 <div align="center">
-  <img src="assets/shot-profiles.png" alt="LIMBO v2.1 — Build Profiles & Alt+1..4 Quick-Swap" width="96%" />
+  <img src="assets/shot-profiles.png?v=210" alt="LIMBO v2.1 — Build Profiles & Alt+1..4 Quick-Swap" width="96%" />
 </div>
 
 ---
@@ -98,7 +98,7 @@ A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Or
   4. **Chat Guard (`Enter`):** immediately enters `CHAT` mode and exits cleanly on `Enter`, `Esc`, clicking the game world, or pressing your rotation trigger.
 
 <div align="center">
-  <img src="assets/shot-calibration.png" alt="LIMBO v2.1 — Live Dual-Orb Vision Monitor & HSV Calibration" width="96%" />
+  <img src="assets/shot-calibration.png?v=210" alt="LIMBO v2.1 — Live Dual-Orb Vision Monitor & HSV Calibration" width="96%" />
 </div>
 
 ---
@@ -110,7 +110,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 - **Farm & Craft Suite:** Vacuum Loot, Fast Drop (`Ctrl+LMB`), Fast Stash, 1-key Reset Dungeons, 4 **Horadric Cube** modes, **Blacksmith** forging, **Purveyor (Obols)** with Ancestral filter, and **Jeweler** gem crafting. Press `Esc` anytime to abort.
 
 <div align="center">
-  <img src="assets/shot-craft.png" alt="LIMBO v2.1 — Auto-Craft, Smart Auto-Junk & WinRT OCR Auto-Roller" width="96%" />
+  <img src="assets/shot-craft.png?v=210" alt="LIMBO v2.1 — Auto-Craft, Smart Auto-Junk & WinRT OCR Auto-Roller" width="96%" />
 </div>
 
 ---
@@ -121,13 +121,13 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 - **1-Click Signed Updates (`Ed25519`):** cryptographically verified updates install seamlessly without touching your profiles or calibration.
 
 <div align="center">
-  <img src="assets/shot-events.png" alt="LIMBO v2.1 — World Events & Interactive Helltide Map" width="96%" />
+  <img src="assets/shot-events.png?v=210" alt="LIMBO v2.1 — World Events & Interactive Helltide Map" width="96%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/shot-system.png" alt="LIMBO v2.1 — System Settings, Run Timer & Ed25519 Updater" width="96%" />
+  <img src="assets/shot-system.png?v=210" alt="LIMBO v2.1 — System Settings, Run Timer & Ed25519 Updater" width="96%" />
 </div>
 
 ---
