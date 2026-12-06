@@ -28,7 +28,7 @@
 | Tier | Included Modules |
 |---|---|
 | **LIMBO FREE** | 6-Slot 8-Mode Skill Deck, Hold & Weave Macros, Profiles + `Alt+1..4` Quick-Swap, Dual-Orb Vision + HUD Overlay, Live Events + Helltide Map (`Alt+M`), plus **Vacuum Loot**, **Reset Dungeons**, and **RMB Spam**. |
-| **LIMBO PRO** *(Ed25519 HWID key)* | **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller** (full `Enchant -> Accept -> 2-Row OCR -> Replace -> Close` loop), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, and **Jeweler Gems**. |
+| **LIMBO PRO** *(Ed25519 HWID key)* | **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller** (full `Enchant -> Accept -> 2-Row OCR -> Replace -> Close` loop), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, **Jeweler Gems**, and **Soft Smoother** (`LocalPrefs.txt` FPS preset + backup/restore). |
 
 ---
 
@@ -118,6 +118,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 ### 6. Live World Events, Interactive Helltide Map, Run Timer & Signed Updates
 - **World Events & Overlay Map (`Alt + M`):** live countdowns for **World Boss**, **Helltide** (auto-selecting the active zone), and **Legion** with LIMBO's 44.1 kHz dark analog audio alerts.
 - **Pit & Boss Run Session Timer:** tracks live run duration, completed runs, average pace, and runs/hr right in the translucent **Sharp Dark Glass HUD Bar** (auto-splits on `Reset Dungeons` or manual `Alt + R`).
+- **PRO Soft Smoother (`LocalPrefs.txt` FPS Boost):** safely applies low-FX / anti-clutter settings (`LowFX=1`, disables `Distortion`, `FogQuality`, `Reflections`, `GTAOQuality`, `Raytracing`) in `Documents\Diablo IV\LocalPrefs.txt` with automatic backup & 1-click restore — zero CASC/DLL modification.
 - **1-Click Signed Updates (`Ed25519`):** cryptographically verified updates install seamlessly without touching your profiles or calibration.
 
 <div align="center">
