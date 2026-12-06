@@ -15,7 +15,7 @@
 
 <h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, full Occultist WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and Ed25519 auto-updates.</h3>
 
-[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 

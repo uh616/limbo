@@ -15,7 +15,7 @@
 
 <h3>Тактическая консоль для <b>Diablo IV</b> в строгом монохромном стекле с прямыми углами (Rust + Tauri v2): 8 режимов скиллов с условиями между слотами, PRO Студия комбо с живым рекордером, чтение ХП и Ресурса, полный Occultist WinRT OCR авто-ролл аффиксов, умный авто-мусор (GA / Мифики), карта Helltide и автообновления Ed25519.</h3>
 
-[**Скачать LIMBO v2.1 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Скачать LIMBO v2.1 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Подробная Wiki / Гайд**](https://6i6.lol/limbo/wiki) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><a href="README.md">English</a> · <b>Русский</b></sub>
 
