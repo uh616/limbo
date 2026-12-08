@@ -107,7 +107,7 @@ A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Or
 All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 Ultrawide**:
 - **Smart Auto-Junk (`Alt + J`):** scans your inventory, skips empty slots, **protects Ancestral Greater Affix (GA) stars & Mythic Purple items**, and marks everything else as Junk (`Space`) in seconds.
 - **Windows Native WinRT OCR Auto-Roller (`Ctrl + Alt + R`):** uses built-in Windows 10/11 OCR (zero external DLLs) to roll Tempering or Enchanting affixes until your target keyword appears, with a live **`Test OCR`** button in the UI.
-- **Auto Party Abuse (`F7`):** opens Social (`O`) -> `Find a Party` -> `Advanced Search` (`Normal`..`Torment XI`) -> `Search` -> joins the first party -> presses `O` -> clicks `Leave Party` -> clicks `Accept`.
+- **Auto Party Abuse (`F7`):** opens Social (`O`) -> `Find a Party` -> `Advanced Search` (`Normal`..`Torment XI`) -> `Search` -> joins party -> clicks `Transfer Now` and waits through loading -> opens `O` -> `Leave Party` -> `Accept` (auto-clicks `Decline` on `Teleport to Party Leader`).
 - **Farm & Craft Suite:** Vacuum Loot, Fast Drop (`Ctrl+LMB`), Fast Stash, 1-key Reset Dungeons, 4 **Horadric Cube** modes, **Blacksmith** forging, **Purveyor (Obols)** with Ancestral filter, and **Jeweler** gem crafting. Press `Esc` anytime to abort.
 
 > **English Game UI Note:** UI/OCR automation modules (`Auto Party Abuse`, `Occultist OCR`, `Horadric Cube`, `Blacksmith`, `Reset Dungeons`) are built for the **English Diablo IV UI** ? other game languages may have different labels or button positions.
@@ -159,7 +159,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.38_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.38_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.39_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.39_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
