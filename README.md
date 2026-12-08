@@ -159,7 +159,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.37_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.37_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.38_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.38_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
@@ -171,7 +171,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 - **How it works:** LIMBO relies solely on standard Win32 screen pixel reading (GDI), native Windows WinRT OCR, and hardware-style synthetic input (`SendInput`). It never reads or writes `Diablo IV.exe` memory, never injects DLLs, and never intercepts game network traffic. Use any automation in online games at your own discretion.
 - **Local storage:** all profiles, PRO sequences, keybinds, and calibration points live locally in `%APPDATA%\LIMBO\config.json` (existing `v1.x` and `HELLGRID` configs migrate automatically).
-- **Privacy:** zero telemetry, zero analytics; the only network requests are public event timers (`helltides.com`) and signed update checks on `github.com/uh616/limbo`.
+- **Privacy:** minimal anonymous online heartbeat (hashed device ID, plan, version & Diablo IV active flag only; zero personal data); the only other requests are public event timers (`helltides.com`) and update/license checks (`6i6.lol` / `github.com/uh616/limbo`).
 - **Language:** full **English & Russian** UI built in (`RU / EN` pill switch in the titlebar).
 
 </details>
