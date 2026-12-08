@@ -13,7 +13,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
-<h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, full Occultist WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and Ed25519 auto-updates.</h3>
+<h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, full Occultist WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and 1-click in-app auto-updates.</h3>
 
 [**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
@@ -28,7 +28,7 @@
 | Tier | Included Modules |
 |---|---|
 | **LIMBO FREE** | 6-Slot 8-Mode Skill Deck, Hold & Weave Macros, Profiles + `Alt+1..4` Quick-Swap, Dual-Orb Vision + HUD Overlay, Live Events + Helltide Map (`Alt+M`), plus **Vacuum Loot**, **Reset Dungeons**, and **RMB Spam**. |
-| **LIMBO PRO** *(Ed25519 HWID key)* | **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller** (full `Enchant -> Accept -> 2-Row OCR -> Replace -> Close` loop), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, **Jeweler Gems**, and **Soft Smoother** (`LocalPrefs.txt` FPS preset + backup/restore). |
+| **LIMBO PRO** *(License key, up to 2 PCs)* | **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller** (full `Enchant -> Accept -> 2-Row OCR -> Replace -> Close` loop), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, **Jeweler Gems**, and **Soft Smoother** (`LocalPrefs.txt` FPS preset + backup/restore). |
 
 ---
 
@@ -45,7 +45,7 @@
 | **4-Layer Automatic Input Guard (Map, Stash, Blacksmith, Occultist, Codex, Search & Chat)** | Yes | Hijacks typing and breaks clicks |
 | **Mid-Dungeon Profile Quick-Swap (`Alt+1..4`)** | Yes | Manual switching |
 | **Live World Boss / Helltide / Legion timers + overlay map (`Alt+M`)** | Yes | None |
-| **1-click Ed25519 cryptographically signed auto-updates** | Yes | Manual re-download every release |
+| **1-click in-app auto-updates** | Yes | Manual re-download every release |
 | **Zero memory reading or DLL injection (screen pixels + Win32 input only)** | Yes | Varies |
 
 ---
@@ -121,7 +121,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 ### 6. Live World Events, Interactive Helltide Map & Signed Updates
 - **World Events & Overlay Map (`Alt + M`):** live countdowns for **World Boss**, **Helltide** (auto-selecting the active zone), and **Legion** with LIMBO's 44.1 kHz dark analog audio alerts.
 - **PRO Soft Smoother (`LocalPrefs.txt` FPS Boost):** safely applies low-FX / anti-clutter settings (`LowFX=1`, disables `Distortion`, `FogQuality`, `Reflections`, `GTAOQuality`, `Raytracing`) in `Documents\Diablo IV\LocalPrefs.txt` with automatic backup & 1-click restore — zero CASC/DLL modification.
-- **1-Click Signed Updates (`Ed25519`):** cryptographically verified updates install seamlessly without touching your profiles or calibration.
+- **1-Click In-App Auto-Updates:** updates install automatically from inside the app without touching your profiles or calibration.
 
 <div align="center">
   <img src="assets/shot-events.png?v=211" alt="LIMBO v2.1 — World Events & Interactive Helltide Map" width="96%" />
@@ -130,7 +130,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 <br />
 
 <div align="center">
-  <img src="assets/shot-system.png?v=211" alt="LIMBO v2.1 — System Settings & Ed25519 Updater" width="96%" />
+  <img src="assets/shot-system.png?v=211" alt="LIMBO v2.1 — System Settings & Auto-Updater" width="96%" />
 </div>
 
 ---
@@ -161,10 +161,10 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.37_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.37_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
-3. Whenever a new release ships, a frosted **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, verifies the `Ed25519` signature, installs, and relaunches with all settings preserved.
+3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
 > **Windows SmartScreen Note:**
-> Independent releases are not signed with a commercial EV Authenticode certificate, so Windows may display a SmartScreen prompt on the very first run — click **More info → Run anyway**. Subsequent in-app auto-updates are verified via Ed25519 and run smoothly inside LIMBO.
+> Independent releases are not signed with a commercial EV Authenticode certificate, so Windows may display a SmartScreen prompt on the very first run — click **More info → Run anyway**. Every future update installs automatically inside LIMBO.
 
 <details>
 <summary><b>Safety, Architecture & Local Configuration</b></summary>

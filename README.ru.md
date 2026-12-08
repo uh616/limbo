@@ -13,7 +13,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
-<h3>Тактическая консоль для <b>Diablo IV</b> в строгом монохромном стекле с прямыми углами (Rust + Tauri v2): 8 режимов скиллов с условиями между слотами, PRO Студия комбо с живым рекордером, чтение ХП и Ресурса, полный Occultist WinRT OCR авто-ролл аффиксов, умный авто-мусор (GA / Мифики), карта Helltide и автообновления Ed25519.</h3>
+<h3>Тактическая консоль для <b>Diablo IV</b> в строгом монохромном стекле с прямыми углами (Rust + Tauri v2): 8 режимов скиллов с условиями между слотами, PRO Студия комбо с живым рекордером, чтение ХП и Ресурса, полный Occultist WinRT OCR авто-ролл аффиксов, умный авто-мусор (GA / Мифики), карта Helltide и встроенные автообновления.</h3>
 
 [**Скачать LIMBO v2.1 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Подробная Wiki / Гайд**](https://6i6.lol/limbo/wiki) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
@@ -28,7 +28,7 @@
 | Тариф | Что включено |
 |---|---|
 | **LIMBO FREE** | Конструктор (6 слотов · 8 режимов), Hold-макросы, Профили + свап `Alt+1..4`, Двойной Vision + HUD-оверлей, Карта и События (`Alt+M`), а также **Пылесос лута**, **Быстрый ресет подземелий** и **Спам ПКМ**. |
-| **LIMBO PRO** *(Ed25519 HWID ключ)* | **PRO Студия комбо и живой рекордер**, **Occultist WinRT OCR Авто-ролл** (полный цикл `Enchant -> Accept -> 2 строки -> Replace Affix -> Close`), **Умный авто-мусор** (`Alt+J`), **Быстрый сброс** (`F3`), **Всё в сундук** (`F5`), **Спам ЛКМ** (`F2`), **Куб Хорадримов**, **Кузнец**, **Оболы**, **Ювелир** и **Soft Smoother** (оптимизация `LocalPrefs.txt` с авто-бэкапом). |
+| **LIMBO PRO** *(Ключ до 2 ПК)* | **PRO Студия комбо и живой рекордер**, **Occultist WinRT OCR Авто-ролл** (полный цикл `Enchant -> Accept -> 2 строки -> Replace Affix -> Close`), **Умный авто-мусор** (`Alt+J`), **Быстрый сброс** (`F3`), **Всё в сундук** (`F5`), **Спам ЛКМ** (`F2`), **Куб Хорадримов**, **Кузнец**, **Оболы**, **Ювелир** и **Soft Smoother** (оптимизация `LocalPrefs.txt` с авто-бэкапом). |
 
 ---
 
@@ -94,7 +94,7 @@
 
 1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.37_x64-setup.exe`** (установщик с автообновлениями) или **`LIMBO_2.1.37_x64-portable.exe`** (портативная версия в одном файле без установки).
 2. Запустите установщик (устанавливается в `%LOCALAPPDATA%`, права администратора не нужны; язык `RU / EN` переключается в шапке окна).
-3. Новые версии прилетают автоматически по кнопке **`vX.Y.Z`** в шапке с проверкой криптоподписи `Ed25519`.
+3. Новые версии ставятся автоматически в 1 клик по кнопке **`vX.Y.Z`** в шапке программы.
 
 ---
 
