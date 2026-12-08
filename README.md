@@ -43,7 +43,7 @@
 | **Dual-Orb Vision (HP through Barrier/Fortify/Poison + All-Class Resource Orb)** | Yes | Breaks under shields or shaders |
 | **Windows Native WinRT OCR Auto-Roller (Temper / Enchant) + Smart GA/Mythic Auto-Junk** | Yes | None |
 | **4-Layer Automatic Input Guard (Map, Stash, Blacksmith, Occultist, Codex, Search & Chat)** | Yes | Hijacks typing and breaks clicks |
-| **Mid-Dungeon Profile Quick-Swap (`Alt+1..4`) & Pit/Boss Run Session Timer** | Yes | Manual switching |
+| **Mid-Dungeon Profile Quick-Swap (`Alt+1..4`)** | Yes | Manual switching |
 | **Live World Boss / Helltide / Legion timers + overlay map (`Alt+M`)** | Yes | None |
 | **1-click Ed25519 cryptographically signed auto-updates** | Yes | Manual re-download every release |
 | **Zero memory reading or DLL injection (screen pixels + Win32 input only)** | Yes | Varies |
@@ -107,7 +107,7 @@ A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Or
 All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 Ultrawide**:
 - **Smart Auto-Junk (`Alt + J`):** scans your inventory, skips empty slots, **protects Ancestral Greater Affix (GA) stars & Mythic Purple items**, and marks everything else as Junk (`Space`) in seconds.
 - **Windows Native WinRT OCR Auto-Roller (`Ctrl + Alt + R`):** uses built-in Windows 10/11 OCR (zero external DLLs) to roll Tempering or Enchanting affixes until your target keyword appears, with a live **`Test OCR`** button in the UI.
-- **Auto Party Abuse (`F7`):** opens Social (`O`) -> `Find a Party` -> `Advanced Search` (`Normal`..`Torment XI`) -> `Search` -> joins the first available party.
+- **Auto Party Abuse (`F7`):** opens Social (`O`) -> `Find a Party` -> `Advanced Search` (`Normal`..`Torment XI`) -> `Search` -> joins the first party -> presses `O` -> clicks `Leave Party` -> clicks `Accept`.
 - **Farm & Craft Suite:** Vacuum Loot, Fast Drop (`Ctrl+LMB`), Fast Stash, 1-key Reset Dungeons, 4 **Horadric Cube** modes, **Blacksmith** forging, **Purveyor (Obols)** with Ancestral filter, and **Jeweler** gem crafting. Press `Esc` anytime to abort.
 
 > **English Game UI Note:** UI/OCR automation modules (`Auto Party Abuse`, `Occultist OCR`, `Horadric Cube`, `Blacksmith`, `Reset Dungeons`) are built for the **English Diablo IV UI** ? other game languages may have different labels or button positions.
@@ -118,9 +118,8 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ---
 
-### 6. Live World Events, Interactive Helltide Map, Run Timer & Signed Updates
+### 6. Live World Events, Interactive Helltide Map & Signed Updates
 - **World Events & Overlay Map (`Alt + M`):** live countdowns for **World Boss**, **Helltide** (auto-selecting the active zone), and **Legion** with LIMBO's 44.1 kHz dark analog audio alerts.
-- **Pit & Boss Run Session Timer:** tracks live run duration, completed runs, average pace, and runs/hr right in the translucent **Sharp Dark Glass HUD Bar** (auto-splits on `Reset Dungeons` or manual `Alt + R`).
 - **PRO Soft Smoother (`LocalPrefs.txt` FPS Boost):** safely applies low-FX / anti-clutter settings (`LowFX=1`, disables `Distortion`, `FogQuality`, `Reflections`, `GTAOQuality`, `Raytracing`) in `Documents\Diablo IV\LocalPrefs.txt` with automatic backup & 1-click restore — zero CASC/DLL modification.
 - **1-Click Signed Updates (`Ed25519`):** cryptographically verified updates install seamlessly without touching your profiles or calibration.
 
@@ -131,7 +130,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 <br />
 
 <div align="center">
-  <img src="assets/shot-system.png?v=211" alt="LIMBO v2.1 — System Settings, Run Timer & Ed25519 Updater" width="96%" />
+  <img src="assets/shot-system.png?v=211" alt="LIMBO v2.1 — System Settings & Ed25519 Updater" width="96%" />
 </div>
 
 ---
@@ -144,7 +143,6 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 | `F6` | Manual engine pause / resume |
 | `Alt + 1..4` | Instant Mid-Dungeon Profile Quick-Swap |
 | `Alt + M` | Toggle interactive Helltide Map overlay |
-| `Alt + R` | Manual Pit / Boss Run Timer split |
 | `Alt + J` | Smart Auto-Junk inventory (keeps GA stars & Mythic Purple) |
 | `Ctrl + Alt + R` | Start / stop WinRT OCR Auto-Roller (Temper / Enchant) |
 | `Mouse5` | Start / stop combat rotation (Toggle or Hold) |
@@ -152,7 +150,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 | `V` / `F4` | Vacuum Loot (hold) |
 | `F3` | Fast Drop (`Ctrl + LMB`, hold) |
 | `F5` | Fast Stash full inventory (press again to stop) |
-| `4` | 1-key Reset Dungeons (auto-splits Run Timer if enabled) |
+| `4` | 1-key Reset Dungeons |
 | `Esc` | Abort any active craft cycle, sequence, or close map overlay |
 
 *(Every keybind can be remapped directly in the UI by clicking its glass keycap.)*
@@ -161,7 +159,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.35_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.35_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.36_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.36_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a frosted **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, verifies the `Ed25519` signature, installs, and relaunches with all settings preserved.
 
