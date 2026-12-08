@@ -107,7 +107,10 @@ A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Or
 All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 Ultrawide**:
 - **Smart Auto-Junk (`Alt + J`):** scans your inventory, skips empty slots, **protects Ancestral Greater Affix (GA) stars & Mythic Purple items**, and marks everything else as Junk (`Space`) in seconds.
 - **Windows Native WinRT OCR Auto-Roller (`Ctrl + Alt + R`):** uses built-in Windows 10/11 OCR (zero external DLLs) to roll Tempering or Enchanting affixes until your target keyword appears, with a live **`Test OCR`** button in the UI.
+- **Auto Party Abuse (`F7`):** opens Social (`O`) -> `Find a Party` -> `Advanced Search` (`Normal`..`Torment XI`) -> `Search` -> joins the first available party.
 - **Farm & Craft Suite:** Vacuum Loot, Fast Drop (`Ctrl+LMB`), Fast Stash, 1-key Reset Dungeons, 4 **Horadric Cube** modes, **Blacksmith** forging, **Purveyor (Obols)** with Ancestral filter, and **Jeweler** gem crafting. Press `Esc` anytime to abort.
+
+> **English Game UI Note:** UI/OCR automation modules (`Auto Party Abuse`, `Occultist OCR`, `Horadric Cube`, `Blacksmith`, `Reset Dungeons`) are built for the **English Diablo IV UI** ? other game languages may have different labels or button positions.
 
 <div align="center">
   <img src="assets/shot-craft.png?v=211" alt="LIMBO v2.1 — Auto-Craft, Smart Auto-Junk & WinRT OCR Auto-Roller" width="96%" />
@@ -158,7 +161,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.34_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.34_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.35_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.35_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a frosted **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, verifies the `Ed25519` signature, installs, and relaunches with all settings preserved.
 
