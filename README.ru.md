@@ -59,7 +59,7 @@
   <img src="assets/shot-builder.png?v=211" alt="LIMBO v2.1 — 8-Mode Skill Deck" width="96%" />
 </div>
 
-### 2. PRO Студия комбо и живой рекордер
+### 2. PRO Студия: комбо, живой рекордер и фиксация курсора по центру (Вихрь)
 <div align="center">
   <img src="assets/shot-studio.png?v=211" alt="LIMBO v2.1 — PRO Sequence Studio" width="96%" />
 </div>
@@ -94,7 +94,7 @@
 
 ## Установка (Windows x64)
 
-1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.49_x64-setup.exe`** (установщик с автообновлениями) или **`LIMBO_2.1.49_x64-portable.exe`** (портативная версия в одном файле без установки).
+1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.50_x64-setup.exe`** (установщик с автообновлениями) или **`LIMBO_2.1.50_x64-portable.exe`** (портативная версия в одном файле без установки).
 2. Запустите установщик (устанавливается в `%LOCALAPPDATA%`, права администратора не нужны; язык `RU / EN` переключается в шапке окна).
 3. Новые версии ставятся автоматически в 1 клик по кнопке **`vX.Y.Z`** в шапке программы.
 

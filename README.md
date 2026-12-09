@@ -149,6 +149,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 | `Ctrl + Alt + R` | Start / stop WinRT OCR Auto-Roller (Temper / Enchant) |
 | `Mouse5` | Start / stop combat rotation (Toggle or Hold) |
 | `Enter` | Auto-enter Chat Typing mode (`Enter` / `Esc` / world click exits) |
+| `MButton` | **PRO Combat Cursor Lock** (Hold) — locks cursor to your feet (`ClipCursor`); scroll wheel while held to live-trim Y height on bosses |
 | `V` / `F4` | Vacuum Loot (hold) |
 | `F3` | Fast Drop (`Ctrl + LMB`, hold) |
 | `F5` | Fast Stash full inventory (press again to stop) |
@@ -161,7 +162,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.49_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.49_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.50_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.50_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
