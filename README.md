@@ -56,6 +56,7 @@
 Every Diablo IV skill slot runs on an independent 10 ms scheduling channel:
 - **8 Modes:** `DPS` (high-speed cast), `CD` (cast immediately off cooldown), `Tmr` (maintenance timer), `HP%` (emergency defensive save), **`Chn` (Hold-Channel** for Whirlwind / Incinerate / Lightning Storm / Dance of Knives with 22 ms automatic micro-release so CD casts fire cleanly without interrupting your spin), **`Res<`** (cast generator when Resource drops below threshold), **`Res>`** (cast spender above threshold), and `Off`.
 - **Cross-Slot Conditions:** link any slot to fire only when another slot is Ready (`If S2 Ready`) or On Cooldown (`If S4 On CD`).
+- **Secondary `Send` Keys (`5` / `6` for LMB / RMB):** bind secondary keyboard keys in Diablo IV Controls and set them in `Send` so casts never fight mouse clicks/looting (**tip:** uncheck `Combine Move / Interact / Basic Skill Slot` in D4 Controls so key `5` casts without moving toward the cursor).
 - **Hold & Weave Macros:** dedicated hold-weave loops (e.g. `Perma-TP R + Q` or `Hold Hydra RMB` with a 150 ms hold grace so short clicks like `Show Materials` stay native).
 
 <div align="center">

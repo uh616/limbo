@@ -45,6 +45,8 @@
   - **WinRT OCR Авто-Ролл (`F10`):** встроенный OCR Windows 10/11 крутит Зачарование до нужного аффикса + кнопка **Тест OCR**.
   - **Авто Пати Абуз (`F7`):** Social (`O`) → Find a Party → Advanced Search (`Normal`..`Torment XI`) → Search → Join → `Transfer Now` (ждёт загрузку) → `O` → Leave Party → Accept (и жмёт `Decline` на окне телепортации к лидеру).
 
+> **Совет для ЛКМ / ПКМ:** назначьте в Diablo IV (Controls) вторые клавиши `5` / `6` на ЛКМ/ПКМ и укажите их в поле `Send`, и снимите галочку **Combine Move / Interact / Basic Skill Slot**, чтобы клавиша `5` только кастовала скилл и не двигала персонажа к курсору.
+
 > **Важно:** для UI/OCR-автоматизации (Авто Пати Абуз, Оккультист OCR, Куб, Кузнец, Reset Dungeons) в самой игре **Diablo IV должен стоять английский язык (English UI)**.
   - **Мгновенная смена профиля (`Alt+1..4`)** прямо в данже без выхода из игры.
   - **PRO Soft Smoother (`LocalPrefs.txt` FPS Boost):** безопасный пресет снижения лишних эффектов (`LowFX=1`, отключение `Distortion`, `Reflections`, `FogQuality`, `GTAOQuality`, `Raytracing`) через официальный `LocalPrefs.txt` с авто-бэкапом и откатом в 1 клик (0% риска бана).
