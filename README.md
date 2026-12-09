@@ -89,7 +89,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 ---
 
 ### 4. Dual-Orb Vision Engine & 4-Layer Automatic Input Guard
-A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Orb, all 6 Skill Slots, and the Right Resource Orb simultaneously**:
+A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Orb, all 6 Skill Slots, and the Right Resource Orb simultaneously** across **both Centered and Left Corner D4 HUD layouts (`Auto / Centered / Left Corner`)**:
 - **Health Orb & Auto-Potion:** reads real HP underneath translucent blue **Ice Armor Barrier**, dark **Fortify** shadow seams, and lethal **Poison DoT** (**Anti-Poison**), with built-in colorblind presets (`Standard`, `Protanopia`, `Deuteranopia`, `Tritanopia`) and 1-click HSV sampling.
 - **Universal Resource Orb:** automatically reads Mana, Fury, Spirit, Essence, Energy, and Vigor across all 6 classes (plus optional custom color picking for HDR/ReShade).
 - **4-Layer Automatic Input Guard (no manual `F6` toggle required):**
@@ -163,7 +163,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.51_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.51_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.52_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.52_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
