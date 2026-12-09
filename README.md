@@ -10,12 +10,12 @@
 [![Platform](https://img.shields.io/badge/Windows-x64-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Stack](https://img.shields.io/badge/Rust-Tauri_v2-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Website](https://img.shields.io/badge/6i6.lol-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://6i6.lol/limbo)
-[![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
+[![Discord](https://img.shields.io/badge/Discord-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://discord.gg/umpdNhkJSH)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
 <h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, <b>PRO In-Game Build Planner (Alt+B)</b> for InfinityBuilds / D4Builds / Mobalytics / Maxroll / D2Core, Dual-Orb HP &amp; Resource vision + HUD Telemetry (FPS/Ping/CPU/GPU), Occultist WinRT OCR Auto-Roller, Auto Party Abuse, live Helltide map, and 1-click in-app auto-updates.</h3>
 
-[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Discord**](https://discord.gg/umpdNhkJSH) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 
@@ -181,5 +181,5 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 ---
 
 <div align="center">
-  <sub>Made with pain and love by 616 · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://t.me/solnechniyre6enok">@solnechniyre6enok</a></sub>
+  <sub>Made with pain and love by 616 · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://discord.gg/umpdNhkJSH">Discord</a></sub>
 </div>
