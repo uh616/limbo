@@ -13,7 +13,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://t.me/solnechniyre6enok)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
-<h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, Dual-Orb HP &amp; Resource vision, full Occultist WinRT OCR Auto-Roller, Smart GA/Mythic Auto-Junk, live Helltide map, and 1-click in-app auto-updates.</h3>
+<h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, <b>PRO In-Game Build Planner (Alt+B)</b> for InfinityBuilds / D4Builds / Mobalytics / Maxroll / D2Core, Dual-Orb HP &amp; Resource vision + HUD Telemetry (FPS/Ping/CPU/GPU), Occultist WinRT OCR Auto-Roller, Auto Party Abuse, live Helltide map, and 1-click in-app auto-updates.</h3>
 
 [**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Telegram**](https://t.me/solnechniyre6enok) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
@@ -27,8 +27,8 @@
 
 | Tier | Included Modules |
 |---|---|
-| **LIMBO FREE** | 6-Slot 8-Mode Skill Deck, Hold & Weave Macros, Profiles + `Alt+1..4` Quick-Swap, Dual-Orb Vision + HUD Overlay, Live Events + Helltide Map (`Alt+M`), plus **Vacuum Loot**, **Reset Dungeons**, and **RMB Spam**. |
-| **LIMBO PRO** *(License key, up to 2 PCs)* | **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller** (full `Enchant -> Accept -> 2-Row OCR -> Replace -> Close` loop), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, **Jeweler Gems**, and **Soft Smoother** (`LocalPrefs.txt` FPS preset + backup/restore). |
+| **LIMBO FREE** | 6-Slot 8-Mode Skill Deck, Hold & Weave Macros, Profiles + `Alt+1..4` Quick-Swap, Dual-Orb Vision + HUD Overlay (with optional **FPS / Ping / CPU / GPU** telemetry bar), Live Events + Helltide Map (`Alt+M`), plus **Vacuum Loot**, **Reset Dungeons**, and **RMB Spam**. |
+| **LIMBO PRO** *(License key, up to 2 PCs)* | **In-Game Build Planner (`Alt+B`)** (InfinityBuilds, D4Builds, Mobalytics, Maxroll & D2Core · Gear & 1-click `→ OCR` · all 80 Diablo IV Paragon boards · Ghost click-through mode), **PRO Studio** (Multi-Step Combos & Live Recorder), **Occultist WinRT OCR Auto-Roller**, **Auto Party Abuse** (`F7`), **Smart Auto-Junk** (`Alt+J`), **Fast Drop** (`F3`), **Fast Stash** (`F5`), **Hold LMB Spam** (`F2`), **Horadric Cube**, **Blacksmith Forge**, **Purveyor Obols**, **Jeweler Gems**, and **Soft Smoother** (`LocalPrefs.txt` FPS preset + backup/restore). |
 
 ---
 
@@ -143,6 +143,8 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 | `F6` | Manual engine pause / resume |
 | `Alt + 1..4` | Instant Mid-Dungeon Profile Quick-Swap |
 | `Alt + M` | Toggle interactive Helltide Map overlay |
+| `Alt + B` | Toggle **PRO In-Game Build Planner** overlay (Gear, `→ OCR`, 80-board Paragon, Skills, Ghost Mode) |
+| `F7` | **PRO Auto Party Abuse** (Normal..Torment XI join, transfer, leave & full-party auto-retry) |
 | `Alt + J` | Smart Auto-Junk inventory (keeps GA stars & Mythic Purple) |
 | `Ctrl + Alt + R` | Start / stop WinRT OCR Auto-Roller (Temper / Enchant) |
 | `Mouse5` | Start / stop combat rotation (Toggle or Hold) |
@@ -159,7 +161,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.44_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.44_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.45_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.45_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
