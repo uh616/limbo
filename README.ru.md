@@ -96,7 +96,7 @@
 
 ## Установка (Windows x64)
 
-1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.52_x64-setup.exe`** (установщик с автообновлениями) или **`LIMBO_2.1.52_x64-portable.exe`** (портативная версия в одном файле без установки).
+1. Откройте [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) и скачайте **`LIMBO_2.1.53_x64-setup.exe`** (установщик с автообновлениями) или **`LIMBO_2.1.53_x64-portable.exe`** (портативная версия в одном файле без установки).
    - Поддерживаются оба расположения панели Diablo IV (**`Centered` / по центру** и **`Left Corner` / слева**, режим **`Auto`** в Калибровке выбирает сам).
 2. Запустите установщик (устанавливается в `%LOCALAPPDATA%`, права администратора не нужны; язык `RU / EN` переключается в шапке окна).
 3. Новые версии ставятся автоматически в 1 клик по кнопке **`vX.Y.Z`** в шапке программы.
@@ -104,5 +104,5 @@
 ---
 
 <div align="center">
-  <sub>Сделано с болью и любовью · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://discord.gg/umpdNhkJSH">Discord</a></sub>
+  <sub>Сделано с болью и любовью · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://discord.gg/umpdNhkJSH">Discord</a> · <a href="https://www.elitepvpers.com">elitepvpers</a></sub>
 </div>

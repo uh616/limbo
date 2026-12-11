@@ -163,7 +163,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 
 ## Installation & Auto-Updates (Windows x64)
 
-1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.52_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.52_x64-portable.exe`** (standalone portable binary, zero installation).
+1. Open [**Releases → Latest**](https://github.com/uh616/limbo/releases/latest) and download either **`LIMBO_2.1.53_x64-setup.exe`** (installer with auto-updates) or **`LIMBO_2.1.53_x64-portable.exe`** (standalone portable binary, zero installation).
 2. Run the installer — installs cleanly per-user into `%LOCALAPPDATA%` (**no administrator rights required**).
 3. Whenever a new release ships, a **`vX.Y.Z`** pill appears in the LIMBO titlebar — one click downloads, installs, and relaunches with all settings preserved.
 
@@ -183,5 +183,5 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 ---
 
 <div align="center">
-  <sub>Made with pain and love by 616 · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://discord.gg/umpdNhkJSH">Discord</a></sub>
+  <sub>Made with pain and love by 616 · <a href="https://6i6.lol">6i6.lol</a> · <a href="https://discord.gg/umpdNhkJSH">Discord</a> · <a href="https://www.elitepvpers.com">elitepvpers</a></sub>
 </div>
