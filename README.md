@@ -10,16 +10,29 @@
 [![Platform](https://img.shields.io/badge/Windows-x64-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Stack](https://img.shields.io/badge/Rust-Tauri_v2-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Website](https://img.shields.io/badge/6i6.lol-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://6i6.lol/limbo)
+[![Sanctuary Portal](https://img.shields.io/badge/D4_PORTAL-6i6.lol%2Fd4-ff2a4d?style=for-the-badge&labelColor=060709)](https://6i6.lol/d4)
 [![Discord](https://img.shields.io/badge/Discord-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://discord.gg/umpdNhkJSH)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
 <h3>Minimalist sharp dark glass tactical console for <b>Diablo IV</b> built with native Rust &amp; Tauri v2 — 8-mode 6-slot rotation with Cross-Slot Conditions, PRO Combo Studio &amp; Live Recorder, <b>PRO In-Game Build Planner (Alt+B)</b> for InfinityBuilds / D4Builds / Mobalytics / Maxroll / D2Core, Dual-Orb HP &amp; Resource vision + HUD Telemetry (FPS/Ping/CPU/GPU), Occultist WinRT OCR Auto-Roller, Auto Party Abuse, live Helltide map, and 1-click in-app auto-updates.</h3>
 
-[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Discord**](https://discord.gg/umpdNhkJSH) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Download LIMBO v2.1 for Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Free D4 Map & Portal (6i6.lol/d4)**](https://6i6.lol/d4) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki) · [**6i6.lol/limbo**](https://6i6.lol/limbo) · [**Discord**](https://discord.gg/umpdNhkJSH) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><b>English</b> · <a href="README.ru.md">Русский</a></sub>
 
 </div>
+
+---
+
+## Companion Web Portal — SANCTUARY // 616 (100% Free · Patch 3.3.0)
+
+<div align="center">
+  <a href="https://6i6.lol/d4">
+    <img src="assets/sanctuary-portal-card.png" alt="SANCTUARY // 616 — Free Diablo IV Interactive Map & Lord of Hatred Companion Portal" width="100%" />
+  </a>
+</div>
+
+> Need the **unified 7-region Sanctuary map (860 pins, zero paywalls)**, **Season 16 Tyrael's Gambit**, **12 Lair Boss loot tables & 309 Uniques**, **exact % pools for all 8 Tuning Prisms**, **45 Talisman Sets**, **160 Paragon Glyphs**, **121 Tempering Manuals**, **Obol Gambling Calculator**, or **52 Runewords** in **EN & RU**? Open [**`6i6.lol/d4`**](https://6i6.lol/d4) or star [**`uh616/diablo4-interactive-map`**](https://github.com/uh616/diablo4-interactive-map).
 
 ---
 
@@ -78,7 +91,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 ---
 
 ### 3. Class-Agnostic Profiles, Instant `Alt+1..4` Swap & `LMB2:` Share Codes
-- **Clean Blank Profiles:** `+ Blank Profile` creates an empty, class-agnostic slate (`SPIRITBORN`, `BARBARIAN`, `SORCERER`, `ROGUE`, `NECROMANCER`, `DRUID`, `CUSTOM`), alongside a dedicated `Duplicate` action.
+- **Clean Blank Profiles:** `+ Blank Profile` creates an empty, class-agnostic slate across **all 8 classes** (`PALADIN`, `WARLOCK`, `SPIRITBORN`, `BARBARIAN`, `SORCERER`, `ROGUE`, `NECROMANCER`, `DRUID`, `CUSTOM`), alongside a dedicated `Duplicate` action.
 - **Mid-Dungeon Quick-Swap (`Alt+1..4`):** switch seamlessly between speedfarm, Pit push, and boss killer builds mid-run without opening the menu.
 - **1-Line Build Codes (`LMB2:`):** export and share full 8-mode + PRO Sequence profiles (backwards compatible with legacy `LMB1:` and `HG1:` codes).
 
@@ -91,7 +104,7 @@ Build unlimited custom multi-step skill combos for **any Diablo IV class** with 
 ### 4. Dual-Orb Vision Engine & 4-Layer Automatic Input Guard
 A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Orb, all 6 Skill Slots, and the Right Resource Orb simultaneously** across **both Centered and Left Corner D4 HUD layouts (`Auto / Centered / Left Corner`)**:
 - **Health Orb & Auto-Potion:** reads real HP underneath translucent blue **Ice Armor Barrier**, dark **Fortify** shadow seams, and lethal **Poison DoT** (**Anti-Poison**), with built-in colorblind presets (`Standard`, `Protanopia`, `Deuteranopia`, `Tritanopia`) and 1-click HSV sampling.
-- **Universal Resource Orb:** automatically reads Mana, Fury, Spirit, Essence, Energy, and Vigor across all 6 classes (plus optional custom color picking for HDR/ReShade).
+- **Universal Resource Orb:** automatically reads Mana, Fury, Spirit, Essence, Energy, Vigor, Faith & Wrath across **all 8 classes** (plus optional custom color picking for HDR/ReShade).
 - **4-Layer Automatic Input Guard (no manual `F6` toggle required):**
   1. **Dual-Panel Detection:** automatically recognizes **Blacksmith, Stash, Occultist, Jeweler, Purveyor & Horadric Cube** from keystroke #1 — typing in search/filter boxes and right-clicking pass through natively.
   2. **Fullscreen Menu Guard:** pauses rotation, hides the HUD pill, and unblocks typing on **World Map, Codex, Collections, Social & Shop**.
@@ -107,11 +120,11 @@ A single atomic ~0.04 ms Win32 GDI strip capture reads **both the Left Health Or
 ### 5. Resolution-Independent Farm, Smart Auto-Junk & WinRT OCR Auto-Roller
 All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 Ultrawide**:
 - **Smart Auto-Junk (`Alt + J`):** scans your inventory, skips empty slots, **protects Ancestral Greater Affix (GA) stars & Mythic Purple items**, and marks everything else as Junk (`Space`) in seconds.
-- **Windows Native WinRT OCR Auto-Roller (`Ctrl + Alt + R`):** uses built-in Windows 10/11 OCR (zero external DLLs) to roll Tempering or Enchanting affixes until your target keyword appears, with a live **`Test OCR`** button in the UI.
+- **Windows Native WinRT OCR Auto-Roller (`F10`):** uses built-in Windows 10/11 OCR (zero external DLLs) backed by **647 verified Patch 3.3.0 affixes** to roll Tempering or Enchanting until your target keyword & min threshold appear, with a live **`Test OCR`** button in the UI.
 - **Auto Party Abuse (`F7`):** opens Social (`O`) -> `Find a Party` -> `Advanced Search` (`Normal`..`Torment XI`) -> `Search` -> joins party -> clicks `Transfer Now` and waits through loading -> opens `O` -> `Leave Party` -> `Accept` (auto-clicks `Decline` on `Teleport to Party Leader`).
 - **Farm & Craft Suite:** Vacuum Loot, Fast Drop (`Ctrl+LMB`), Fast Stash, 1-key Reset Dungeons, 4 **Horadric Cube** modes, **Blacksmith** forging, **Purveyor (Obols)** with Ancestral filter, and **Jeweler** gem crafting. Press `Esc` anytime to abort.
 
-> **English Game UI Note:** UI/OCR automation modules (`Auto Party Abuse`, `Occultist OCR`, `Horadric Cube`, `Blacksmith`, `Reset Dungeons`) are built for the **English Diablo IV UI** ? other game languages may have different labels or button positions.
+> **English Game UI Note:** UI/OCR automation modules (`Auto Party Abuse`, `Occultist OCR`, `Horadric Cube`, `Blacksmith`, `Reset Dungeons`) are built for the **English Diablo IV UI** — other game languages may have different labels or button positions.
 
 <div align="center">
   <img src="assets/shot-craft.png?v=211" alt="LIMBO v2.1 — Auto-Craft, Smart Auto-Junk & WinRT OCR Auto-Roller" width="96%" />
@@ -147,7 +160,7 @@ All UI coordinates normalize automatically across **1080p, 1440p, 4K, and 21:9 U
 | `Alt + B` | Toggle **PRO In-Game Build Planner** overlay (Gear, `→ OCR`, 80-board Paragon, Skills, Ghost Mode) |
 | `F7` | **PRO Auto Party Abuse** (Normal..Torment XI join, transfer, leave & full-party auto-retry) |
 | `Alt + J` | Smart Auto-Junk inventory (keeps GA stars & Mythic Purple) |
-| `Ctrl + Alt + R` | Start / stop WinRT OCR Auto-Roller (Temper / Enchant) |
+| `F10` *(or `Ctrl + Alt + R`)* | Start / stop WinRT OCR Auto-Roller (Temper / Enchant) |
 | `Mouse5` | Start / stop combat rotation (Toggle or Hold) |
 | `Enter` | Auto-enter Chat Typing mode (`Enter` / `Esc` / world click exits) |
 | `MButton` | **PRO Combat Cursor Lock** (Hold) — locks cursor to your feet (`ClipCursor`); scroll wheel while held to live-trim Y height on bosses |

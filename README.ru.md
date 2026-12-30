@@ -10,16 +10,29 @@
 [![Platform](https://img.shields.io/badge/Windows-x64-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Stack](https://img.shields.io/badge/Rust-Tauri_v2-181a1f?style=for-the-badge&labelColor=060709)](https://github.com/uh616/limbo/releases/latest)
 [![Website](https://img.shields.io/badge/6i6.lol-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://6i6.lol/limbo)
+[![Портал D4](https://img.shields.io/badge/D4_ПОРТАЛ-6i6.lol%2Fd4-ff2a4d?style=for-the-badge&labelColor=060709)](https://6i6.lol/d4)
 [![Discord](https://img.shields.io/badge/Discord-LIMBO-f4f5f7?style=for-the-badge&labelColor=060709)](https://discord.gg/umpdNhkJSH)
 [![Twitch](https://img.shields.io/badge/Twitch-solnechniyre6enok-181a1f?style=for-the-badge&labelColor=060709)](https://www.twitch.tv/solnechniyre6enok)
 
 <h3>Тактическая консоль для <b>Diablo IV</b> в строгом монохромном стекле (Rust + Tauri v2): 8 режимов скиллов с условиями между слотами, PRO Студия комбо с живым рекордером, <b>PRO Встроенный Билд-Планнер (`Alt+B`)</b> для InfinityBuilds / D4Builds / Mobalytics / Maxroll / D2Core, чтение ХП/Ресурса + HUD-телеметрия (FPS/Ping/CPU/GPU), Occultist WinRT OCR авто-ролл, Авто Пати Абуз, карта Helltide и автообновления в 1 клик.</h3>
 
-[**Скачать LIMBO v2.1 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Подробная Wiki / Гайд**](https://6i6.lol/limbo/wiki) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Discord**](https://discord.gg/umpdNhkJSH) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
+[**Скачать LIMBO v2.1 для Windows (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Карта и портал D4 (6i6.lol/d4)**](https://6i6.lol/d4) · [**Подробная Wiki / Гайд**](https://6i6.lol/limbo/wiki) · [**Сайт 6i6.lol/limbo**](https://6i6.lol/limbo) · [**Discord**](https://discord.gg/umpdNhkJSH) · [**Twitch**](https://www.twitch.tv/solnechniyre6enok) · [**YouTube**](https://www.youtube.com/@616minutes)
 
 <sub><a href="README.md">English</a> · <b>Русский</b></sub>
 
 </div>
+
+---
+
+## Веб-портал SANCTUARY // 616 (100% бесплатно · Патч 3.3.0)
+
+<div align="center">
+  <a href="https://6i6.lol/d4">
+    <img src="assets/sanctuary-portal-card.png" alt="SANCTUARY // 616 — Бесплатная интерактивная карта Diablo IV на русском" width="100%" />
+  </a>
+</div>
+
+> Единая интерактивная карта всех **7 регионов (860 меток без лимита MapGenie)**, **Сезон 16 «Ставка Тираэля»**, **12 боссов логов и 309 уников**, **точные пулы и % всех 8 Призм отладки**, **45 сетов Талисманов**, **160 Глифов Парагона**, **121 мануал Закалки**, **калькулятор Оболов** и **52 рунных слова** на **RU / EN**: [**`6i6.lol/d4`**](https://6i6.lol/d4) · [**`uh616/diablo4-interactive-map`**](https://github.com/uh616/diablo4-interactive-map).
 
 ---
 
@@ -39,7 +52,7 @@
 - **Строгий монохром с прямыми краями (как 6i6.lol / YouMinutes):** убраны скругления, починена тень и слоты в HUD-оверлее поверх игры.
 - **8 режимов в Конструкторе + Условия между слотами:** добавлены **Канал (`HoldChannel`)** с микро-отпусканием 22 мс для Whirlwind / Incinerate / Lightning Storm, **`Res<` / `Res>`** по проценту ресурса и зависимости вида *«только если Слот N готов / на КД»*.
 - **PRO Студия комбо и живой рекордер:** собирайте любые цепочки (`Нажатие`, `Удержание`, `Пауза`, `Ждать КД слота`, `Ждать Ресурс %`, `ЛКМ`, `ПКМ`) или жмите **Запись** — LIMBO запишет ваши тайминги сам.
-- **Двойной Vision-движок (Шар ХП + Шар Ресурса):** универсальное чтение Маны / Ярости / Духа / Эссенции / Энергии / Бодрости всех 6 классов за один 0.04 мс захват экрана.
+- **Двойной Vision-движок (Шар ХП + Шар Ресурса):** универсальное чтение ресурса **всех 8 классов** (включая Паладина и Чернокнижника) за один 0.04 мс захват экрана.
 - **Эндгейм-утилиты:**
   - **Умный авто-мусор (`Alt+J`):** помечает хлам пробелом, автоматически защищая Древние GA-звёзды и фиолетовые Мифики.
   - **WinRT OCR Авто-Ролл (`F10`):** встроенный OCR Windows 10/11 крутит Зачарование до нужного аффикса + кнопка **Тест OCR**.
